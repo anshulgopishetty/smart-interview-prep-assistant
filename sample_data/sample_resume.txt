@@ -1,0 +1,108 @@
+AISHA PATEL
+Data Analyst & Python Developer
+Email: aisha.patel@email.com | LinkedIn: linkedin.com/in/aishapatel | GitHub: github.com/aishapatel
+Location: Hyderabad, India
+
+─────────────────────────────────────────────────────────────────────
+PROFESSIONAL SUMMARY
+─────────────────────────────────────────────────────────────────────
+Motivated Data Analyst and Python Developer with 2 years of experience in
+data analysis, dashboard development, and automation. Skilled in Python,
+SQL, Pandas, NumPy, Matplotlib, and Plotly. Experienced in cleaning large
+datasets, building data pipelines, and creating business intelligence reports.
+Passionate about machine learning and currently expanding skills in scikit-learn
+and TensorFlow. Strong communicator with experience working in agile teams.
+
+─────────────────────────────────────────────────────────────────────
+TECHNICAL SKILLS
+─────────────────────────────────────────────────────────────────────
+Programming Languages : Python, SQL, JavaScript (basic)
+Python Libraries       : Pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit,
+                         Scikit-learn, Flask, Pytest
+Databases              : MySQL, PostgreSQL, SQLite
+Data Tools             : Tableau, Power BI, Excel (advanced), Jupyter Notebook
+Machine Learning       : Linear Regression, Decision Trees, Random Forest,
+                         Classification, Feature Engineering, Scikit-learn
+Developer Tools        : Git, GitHub, VS Code, PyCharm, Docker (basic)
+Cloud                  : AWS S3 (basic), Google Colab
+Other                  : REST API, ETL pipelines, Data Cleaning, Data Visualization,
+                         Unit Testing, Agile, Scrum
+
+─────────────────────────────────────────────────────────────────────
+WORK EXPERIENCE
+─────────────────────────────────────────────────────────────────────
+
+Data Analyst Intern — TechCorp Solutions, Hyderabad
+June 2023 – December 2023
+
+- Built interactive dashboards using Plotly and Streamlit to visualize
+  KPIs for the sales team, reducing manual reporting time by 40%.
+- Wrote SQL queries (PostgreSQL) to extract, join, and aggregate data
+  from 5+ tables for weekly business reports.
+- Cleaned and preprocessed datasets of 200,000+ rows using Pandas —
+  handled missing values, removed duplicates, and standardized columns.
+- Created a Python automation script to send weekly email reports,
+  saving 3 hours of manual work per week.
+- Collaborated with cross-functional teams using Agile/Scrum methodology
+  and tracked tasks in Jira.
+
+Python Developer (Freelance) — Self-Employed
+January 2023 – May 2023
+
+- Developed a web scraping tool using Python and BeautifulSoup to collect
+  competitor pricing data for a small e-commerce client.
+- Built a Flask REST API for a client's inventory management system.
+- Wrote unit tests using Pytest to ensure 85%+ test coverage.
+- Used Git and GitHub for version control and collaborative code review.
+
+─────────────────────────────────────────────────────────────────────
+PROJECTS
+─────────────────────────────────────────────────────────────────────
+
+1. Customer Churn Prediction (Machine Learning Project)
+   Tech Stack: Python, Scikit-learn, Pandas, Matplotlib, Jupyter
+   - Built a classification model to predict customer churn with 84% accuracy.
+   - Performed feature engineering: encoded categorical variables using
+     one-hot encoding, normalized numerical features with StandardScaler.
+   - Compared Logistic Regression, Random Forest, and XGBoost models.
+   - Evaluated using F1 score, ROC-AUC, and confusion matrix.
+   - GitHub: github.com/aishapatel/churn-prediction
+
+2. Sales Analytics Dashboard (Data Visualization)
+   Tech Stack: Python, Streamlit, Plotly, Pandas, SQLite
+   - Created a multi-page Streamlit dashboard for sales trend analysis.
+   - Connected to a SQLite database with SQL queries for data retrieval.
+   - Included bar charts, line plots, pie charts, and KPI metrics.
+   - Deployed on Streamlit Cloud for team sharing.
+   - GitHub: github.com/aishapatel/sales-dashboard
+
+3. ETL Data Pipeline (Data Engineering)
+   Tech Stack: Python, Pandas, PostgreSQL, Airflow (basic)
+   - Designed an ETL pipeline to extract CSV data, transform using
+     Pandas, and load into a PostgreSQL database.
+   - Automated daily scheduling using Airflow.
+   - Handled error logging and retry logic.
+
+─────────────────────────────────────────────────────────────────────
+EDUCATION
+─────────────────────────────────────────────────────────────────────
+
+Bachelor of Technology — Computer Science Engineering
+Osmania University, Hyderabad | 2019 – 2023 | CGPA: 8.2 / 10
+
+Relevant Coursework: Data Structures, Algorithms, Database Management Systems,
+Object Oriented Programming, Statistics, Operating Systems
+
+─────────────────────────────────────────────────────────────────────
+CERTIFICATIONS
+─────────────────────────────────────────────────────────────────────
+- Python for Data Science (Coursera — IBM)
+- SQL for Data Analysis (Udemy)
+- Machine Learning A-Z (Udemy)
+- Google Data Analytics Certificate (Coursera)
+
+─────────────────────────────────────────────────────────────────────
+SOFT SKILLS
+─────────────────────────────────────────────────────────────────────
+Problem Solving · Data Storytelling · Team Collaboration · Communication
+Attention to Detail · Time Management · Quick Learner
